@@ -1,0 +1,539 @@
+:root {
+  color: #24313d;
+  background: #f4f7f9;
+  font-family: Inter, "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+  font-size: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 9px 14px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid #ccd7df;
+  border-radius: 6px;
+  background: #fff;
+  color: #24313d;
+  padding: 10px 12px;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #1f8a70;
+  box-shadow: 0 0 0 3px rgba(31, 138, 112, 0.14);
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 232px minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.sidebar {
+  background: #1f2a32;
+  color: #eef5f3;
+  padding: 24px 18px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 28px;
+}
+
+.brand-mark {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: #2fb389;
+  color: #fff;
+}
+
+.nav {
+  display: grid;
+  gap: 8px;
+}
+
+.nav a,
+.logout-button {
+  color: #c9d9d5;
+  text-decoration: none;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.nav a.router-link-active {
+  background: #2fb389;
+  color: #fff;
+}
+
+.logout-button {
+  width: 100%;
+  margin-top: 18px;
+  background: rgba(255, 255, 255, 0.08);
+  text-align: left;
+}
+
+.main {
+  padding: 28px;
+  min-width: 0;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.eyebrow {
+  color: #1f8a70;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0;
+  margin: 0 0 6px;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 28px;
+  line-height: 1.25;
+  margin-bottom: 0;
+}
+
+h2 {
+  font-size: 18px;
+  line-height: 1.35;
+  margin-bottom: 0;
+}
+
+.panel {
+  background: #fff;
+  border: 1px solid #dde6eb;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.primary {
+  background: #1f8a70;
+  color: #fff;
+}
+
+.ghost {
+  background: #eef5f3;
+  color: #1f6f5c;
+}
+
+.danger {
+  background: #feecec;
+  color: #bc3232;
+}
+
+.subtle-danger {
+  background: rgba(188, 50, 50, 0.12);
+  color: #bc3232;
+}
+
+.center-button {
+  text-align: center;
+}
+
+.form-actions-inline {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.message {
+  display: grid;
+  gap: 6px;
+  border-radius: 6px;
+  margin-bottom: 18px;
+  padding: 12px 14px;
+}
+
+.error {
+  background: #feecec;
+  color: #a72929;
+}
+
+.success {
+  background: #e9f7f1;
+  color: #1f6f5c;
+}
+
+.auth-page {
+  display: grid;
+  min-height: calc(100vh - 56px);
+  place-items: center;
+}
+
+.auth-card {
+  display: grid;
+  gap: 14px;
+  width: min(420px, 100%);
+}
+
+.auth-card label {
+  display: grid;
+  gap: 7px;
+  color: #52616d;
+  font-size: 14px;
+}
+
+.text-link {
+  color: #1f8a70;
+  text-align: center;
+  text-decoration: none;
+}
+
+.registration-layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) minmax(320px, 1.2fr);
+  gap: 20px;
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.wide-panel {
+  grid-column: 1 / -1;
+}
+
+.search-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.log-filter {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(120px, 1fr)) auto auto;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.department-list,
+.doctor-list,
+.schedule-grid,
+.patient-list {
+  display: grid;
+  gap: 10px;
+}
+
+.department-list button,
+.doctor-list button,
+.schedule-grid button {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+  border: 1px solid #dde6eb;
+  background: #f9fbfc;
+  color: #24313d;
+  text-align: left;
+}
+
+.doctor-admin-main {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+  border: 1px solid #dde6eb;
+  background: #f9fbfc;
+  color: #24313d;
+  text-align: left;
+}
+
+.department-list button.active,
+.doctor-list button.active,
+.schedule-grid button.active,
+.doctor-admin-item.active .doctor-admin-main {
+  border-color: #1f8a70;
+  background: #e9f7f1;
+}
+
+.department-list span,
+.doctor-list span,
+.doctor-list small,
+.schedule-grid span,
+.schedule-grid small {
+  color: #52616d;
+  line-height: 1.5;
+}
+
+.schedule-grid {
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+}
+
+.patient-list label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: flex-start;
+  border: 1px solid #dde6eb;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.patient-list input {
+  flex: 0 0 auto;
+  width: auto;
+  margin: 0;
+}
+
+.patient-list span {
+  flex: 1;
+  min-width: 0;
+}
+
+.inline-form {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(120px, 1fr)) auto;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.submit-button {
+  margin-top: 16px;
+}
+
+.admin-form,
+.admin-form label,
+.panel label:not(.patient-list label) {
+  display: grid;
+  gap: 8px;
+}
+
+.admin-form {
+  align-content: start;
+  gap: 14px;
+}
+
+.hint {
+  color: #52616d;
+  line-height: 1.6;
+  margin: 14px 0 0;
+}
+
+.stat-list {
+  display: grid;
+  gap: 10px;
+}
+
+.stat-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  border-bottom: 1px solid #e8eef2;
+  padding: 10px 0;
+}
+
+.axis-chart {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.axis-chart svg {
+  display: block;
+  width: 100%;
+  min-width: 520px;
+  height: auto;
+}
+
+.grid-lines line {
+  stroke: #e8eef2;
+  stroke-width: 1;
+}
+
+.axis-line {
+  stroke: #8fa0ad;
+  stroke-width: 1.2;
+}
+
+.axis-labels text,
+.x-label {
+  fill: #52616d;
+  font-size: 12px;
+}
+
+.bar-value {
+  fill: #24313d;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.axis-bar {
+  rx: 4px;
+  ry: 4px;
+}
+
+.row-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  background: rgba(31, 42, 50, 0.38);
+  padding: 20px;
+}
+
+.confirm-dialog {
+  width: min(420px, 100%);
+  border: 1px solid #dde6eb;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 18px 48px rgba(31, 42, 50, 0.22);
+  padding: 22px;
+}
+
+.confirm-dialog p {
+  color: #52616d;
+  line-height: 1.7;
+  margin: 12px 0 0;
+}
+
+.confirm-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+th,
+td {
+  border-bottom: 1px solid #e8eef2;
+  padding: 12px 10px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+th {
+  color: #52616d;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.detail-cell {
+  max-width: 360px;
+  white-space: normal;
+}
+
+.prose {
+  max-width: 860px;
+  line-height: 1.8;
+}
+
+@media (max-width: 980px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: grid;
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .brand {
+    margin-bottom: 0;
+  }
+
+  .nav {
+    grid-template-columns: repeat(3, max-content);
+  }
+
+  .logout-button {
+    width: max-content;
+    margin-top: 0;
+  }
+
+  .registration-layout,
+  .admin-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .main {
+    padding: 18px 14px;
+  }
+
+  .nav {
+    grid-template-columns: 1fr;
+  }
+
+  .inline-form,
+  .search-row,
+  .log-filter {
+    grid-template-columns: 1fr;
+  }
+}
